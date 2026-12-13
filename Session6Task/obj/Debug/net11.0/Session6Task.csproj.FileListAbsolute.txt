@@ -1,0 +1,16 @@
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\bin\Debug\net11.0\Session6Task.exe
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\bin\Debug\net11.0\Session6Task.deps.json
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\bin\Debug\net11.0\Session6Task.runtimeconfig.json
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\bin\Debug\net11.0\Session6Task.runtimeconfig.dev.json
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\bin\Debug\net11.0\Session6Task.dll
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\bin\Debug\net11.0\Session6Task.pdb
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.AssemblyInfoInputs.cache
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.AssemblyInfo.cs
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.csproj.CoreCompileInputs.cache
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.dll
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\refint\Session6Task.dll
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.pdb
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6Task.genruntimeconfig.cache
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\ref\Session6Task.dll
+C:\Users\mnme0\Documents\C#\Projects\Session6Task\obj\Debug\net11.0\Session6.8A286759.Up2Date
